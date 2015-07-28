@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- アプリケーション -->
+    <string name="app_name">バスくる for 京急</string>
+    <string name="copyright">Copyright (c) 2011 BobTabo. All Rights Reserved.</string>
+	<string name="new_version_info">バージョンアップしました。\n最新版に更新して下さい。</string>
+    
+	<!-- サーバ接続 -->
+	<string name="keikyu_syllabary">http://keikyu-bus-loca.jp/BusLocWeb/getSelStopKana.do?stf={0}&amp;stn={1}&amp;usn={2}&amp;dsn={3}</string>
+	<string name="keikyu_station">http://keikyu-bus-loca.jp/BusLocWeb/getSelStop.do?div=2&amp;stf=1&amp;stn=&amp;swd={0}</string>
+    <string name="keikyu_navigation">http://keikyu-bus-loca.jp/BusLocWeb/getInpApchInfo.do?usn={0}&amp;dsn={1}</string>
+    <string name="keikyu_time_station">http://timetablenavi.keikyu-bus.co.jp/dia/timetable/web/syllabary/{0}/</string>
+    <string name="keikyu_time_url">http://timetablenavi.keikyu-bus.co.jp</string>
+    <string name="keikyu_time_bus_url">http://timetablenavi.keikyu-bus.co.jp</string>
+    <string name="play_store_url">https://play.google.com/store/apps/details?id=org.buskuru.keikyu</string>
+    <string name="market_url">market://details?id=org.buskuru.keikyu</string>
+ 
+    <!-- アラート通知設定 -->
+    <string name="category_title">通知予約設定</string>
+
+    <string name="key_notice_preference">key_notice</string>
+    <string name="notice_title">接近情報を通知する</string>
+    <string name="notice_summary">notice_summary</string>
+    
+    <string name="key_list_preference">key_list</string>
+    <string name="pref_screen">pref</string>
+    <string name="list_title">通知間隔</string>
+    <string name="list_summary">list_summary</string>
+    <string name="list_dialogtitle">通知間隔</string>
+	
+	<string name="key_notice_target_preference">key_notice_target</string>
+	<string name="notice_target_title">接近情報の監視対象設定</string>
+	
+	<string name="key_monitor_preference">key_monitor</string>
+	<string name="monitor_title">接近情報の監視時間設定</string>
+
+    <string name="key_notice_holiday_preference">key_notice_holiday</string>
+    <string name="notice_holiday_title">土日祝も監視する</string>
+    <string name="notice_holiday_summary">holiday_summary</string>
+    
+    <string name="category_title_2">バージョン情報</string>
+	<string name="key_version_preference">key_version</string>
+	
+    <!-- Admob -->
+    <string name="ad_unit_id">ca-app-pub-6138499036075105/3434029077</string>
+    <string name="ad_unit_id_interstitial">ca-app-pub-6138499036075105/7393223871</string>
+</resources>
