@@ -1,6 +1,6 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.activity;
@@ -35,7 +35,7 @@ import android.webkit.WebViewClient;
 
 /**
  * バス接近情報を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
  * @version $Revision: 497 $ $Date: 2015-03-29 03:45:33 +0900 (日, 29 3 2015) $
  */
@@ -148,7 +148,7 @@ public class NavigationActivity extends BaseActivity implements Runnable {
 		ws.setSupportZoom(true);
 		ws.setJavaScriptEnabled(true);
 		ws.setDefaultZoom(ZoomDensity.FAR);
-		ws.setPluginsEnabled(true);
+//		ws.setPluginsEnabled(true);
 		ws.setUseWideViewPort(true);
 		ws.setLoadWithOverviewMode(true);
 		ws.setTextSize(TextSize.LARGER);
@@ -184,7 +184,7 @@ public class NavigationActivity extends BaseActivity implements Runnable {
 
 	/**
 	 * HTMLソースを解析し、Webページを表示します。
-	 * 
+	 *
 	 * @param src
 	 *            HTMLソース
 	 */
