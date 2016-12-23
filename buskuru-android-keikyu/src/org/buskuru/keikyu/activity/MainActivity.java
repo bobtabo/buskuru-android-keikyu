@@ -1,6 +1,6 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.activity;
@@ -39,7 +39,7 @@ import android.widget.TextView.BufferType;
 
 /**
  * トップ画面を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
  * @version $Revision: 428 $ $Date: 2015-01-29 02:43:56 +0900 (木, 29 1 2015) $
  */
@@ -67,7 +67,7 @@ public class MainActivity extends BaseActivity implements OnItemClickListener,
 		FavoritesAdapter adapter = new FavoritesAdapter(this, android.R.layout.simple_list_item_1);
 		listView.setAdapter(adapter);
 
-		showVersionUpInfo();
+//		showVersionUpInfo();
 	}
 
 	/**
