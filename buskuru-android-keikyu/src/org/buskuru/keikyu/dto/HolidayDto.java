@@ -10,7 +10,7 @@ import java.io.Serializable;
 /**
  * 祝日情報を格納するDTOクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class HolidayDto implements Serializable {
 	private static final long serialVersionUID = 4865663911837211927L;

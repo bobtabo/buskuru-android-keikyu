@@ -35,7 +35,7 @@ import android.widget.TextView;
 /**
  * 時刻表バス選択画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class TimeTableBusActivity extends BaseActivity implements Runnable, OnItemClickListener {
 

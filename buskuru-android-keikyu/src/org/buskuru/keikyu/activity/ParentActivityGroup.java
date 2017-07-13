@@ -39,7 +39,7 @@ import android.widget.LinearLayout;
 /**
  * アクティビティを管理するクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 @SuppressWarnings("deprecation")
 public class ParentActivityGroup extends ActivityGroup implements OnClickListener {

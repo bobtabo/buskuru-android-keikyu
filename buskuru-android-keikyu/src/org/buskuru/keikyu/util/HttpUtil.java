@@ -30,7 +30,7 @@ import android.util.Log;
 /**
  * HTTP関連のユーティリティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 @SuppressWarnings("deprecation")
 public final class HttpUtil {

@@ -14,7 +14,7 @@ import android.content.Intent;
 /**
  * 端末の電源オンを受け取る受信クラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class BootReceiver extends BroadcastReceiver {
 

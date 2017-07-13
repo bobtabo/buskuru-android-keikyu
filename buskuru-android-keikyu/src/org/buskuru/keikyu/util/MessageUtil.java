@@ -17,7 +17,7 @@ import android.widget.TextView;
 /**
  * メッセージの共通処理を行います。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public final class MessageUtil {
 

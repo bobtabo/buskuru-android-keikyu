@@ -18,7 +18,7 @@ import android.widget.TextView;
 /**
  * 停留所リストのアダプタクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class TimeTableBusListAdapter extends SimpleAdapter {
 

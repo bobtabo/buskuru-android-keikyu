@@ -11,7 +11,7 @@ import java.util.Map;
 /**
  * HTMLを解析する基底クラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public abstract class BaseHtmlParser implements HtmlParser<String, String> {
 

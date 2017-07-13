@@ -19,7 +19,7 @@ import org.htmlcleaner.TagNode;
 /**
  * 接近情報HTMLを解析するクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class AccessNoticeParser extends BaseHtmlParser {
 

@@ -10,7 +10,7 @@ import java.io.Serializable;
 /**
  * バス接近情報を格納するDTOクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class NavigationDto implements Serializable {
 	private static final long serialVersionUID = -1170124604391162077L;

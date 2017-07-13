@@ -29,7 +29,7 @@ import android.widget.ListView;
 /**
  * 時刻表／停留所履歴を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class TimeTableStationHistoryActivity extends BaseActivity implements OnItemClickListener,
 		OnItemLongClickListener {

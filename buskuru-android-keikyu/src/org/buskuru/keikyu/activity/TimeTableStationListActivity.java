@@ -24,7 +24,7 @@ import android.widget.ListView;
 /**
  * 時刻表／停留所選択を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class TimeTableStationListActivity extends BaseActivity implements OnItemClickListener {
 	private ListView listView;

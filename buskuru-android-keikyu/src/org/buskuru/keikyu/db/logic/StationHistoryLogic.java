@@ -18,7 +18,7 @@ import android.content.Context;
 /**
  * 停留所履歴Logicクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class StationHistoryLogic extends AbstractLogic<StationHistory> {
 

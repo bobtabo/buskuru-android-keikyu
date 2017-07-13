@@ -40,7 +40,7 @@ import android.widget.TextView;
 /**
  * 時刻表メイン画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  */
 public class TimeTableMainActivity extends BaseActivity implements OnItemClickListener,
 		OnItemLongClickListener, OnClickListener {
