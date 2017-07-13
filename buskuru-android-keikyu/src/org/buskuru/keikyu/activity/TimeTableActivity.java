@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu.activity;
 
-/* $Id: TimeTableActivity.java 161 2014-05-19 14:26:42Z nagashiba $ */
-
 import java.util.concurrent.TimeUnit;
 
 import org.buskuru.keikyu.R;
@@ -30,7 +28,6 @@ import android.webkit.WebViewClient;
  * 時刻表画面を処理するアクティビティクラスです。
  *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 @SuppressWarnings("deprecation")
 @UseMenu

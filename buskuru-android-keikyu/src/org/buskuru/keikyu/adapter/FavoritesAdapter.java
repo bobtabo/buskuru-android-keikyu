@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.adapter;
-
-/* $Id: FavoritesAdapter.java 416 2015-01-28 04:21:02Z nagashiba $ */
 
 import java.util.LinkedHashMap;
 import java.util.LinkedList;
@@ -20,6 +18,7 @@ import org.buskuru.keikyu.service.AccessNoticeService;
 import org.buskuru.keikyu.util.DateUtil;
 import org.buskuru.keikyu.util.StringUtil;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -35,9 +34,8 @@ import android.widget.TextView;
 
 /**
  * お気に入りリストのアダプタクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 416 $ $Date: 2015-01-28 13:21:02 +0900 (水, 28 1 2015) $
  */
 public class FavoritesAdapter extends ArrayAdapter<String> implements Constants {
 	private LayoutInflater mInflater;
@@ -46,7 +44,7 @@ public class FavoritesAdapter extends ArrayAdapter<String> implements Constants 
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 * @param textViewResourceId
@@ -62,6 +60,7 @@ public class FavoritesAdapter extends ArrayAdapter<String> implements Constants 
 	/**
 	 * {@inheritDoc}
 	 */
+	@SuppressLint("InflateParams")
 	@Override
 	public View getView(int position, View convertView, ViewGroup parent) {
 		if (convertView == null) {
@@ -151,7 +150,7 @@ public class FavoritesAdapter extends ArrayAdapter<String> implements Constants 
 
 	/**
 	 * 直近バス確認ボタンを設定します。
-	 * 
+	 *
 	 * @param position
 	 *            チェック対象インデックス
 	 */

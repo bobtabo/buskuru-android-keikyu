@@ -1,19 +1,16 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.dto;
-
-/* $Id: HolidayDto.java 75 2014-04-20 05:13:42Z nagashiba $ */
 
 import java.io.Serializable;
 
 /**
  * 祝日情報を格納するDTOクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 75 $ $Date: 2014-04-20 14:13:42 +0900 (日, 20 4 2014) $
  */
 public class HolidayDto implements Serializable {
 	private static final long serialVersionUID = 4865663911837211927L;

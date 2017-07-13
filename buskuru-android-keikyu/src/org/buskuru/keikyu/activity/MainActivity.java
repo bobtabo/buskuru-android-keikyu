@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu.activity;
 
-/* $Id: MainActivity.java 428 2015-01-28 17:43:56Z nagashiba $ */
-
 import java.util.List;
 
 import org.buskuru.keikyu.BusNaviApplication;
@@ -19,6 +17,7 @@ import org.buskuru.keikyu.dto.NavigationDto;
 import org.buskuru.keikyu.util.MessageUtil;
 import org.buskuru.keikyu.util.StringUtil;
 
+import android.annotation.SuppressLint;
 import android.app.AlertDialog;
 import android.content.DialogInterface;
 import android.content.Intent;
@@ -41,7 +40,6 @@ import android.widget.TextView.BufferType;
  * トップ画面を処理するアクティビティクラスです。
  *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 428 $ $Date: 2015-01-29 02:43:56 +0900 (木, 29 1 2015) $
  */
 @UseMenu
 public class MainActivity extends BaseActivity implements OnItemClickListener,
@@ -111,6 +109,7 @@ public class MainActivity extends BaseActivity implements OnItemClickListener,
 	/**
 	 * {@inheritDoc}
 	 */
+	@SuppressLint("InflateParams")
 	@Override
 	public boolean onItemLongClick(AdapterView<?> paramAdapterView, View paramView, int paramInt,
 			long paramLong) {

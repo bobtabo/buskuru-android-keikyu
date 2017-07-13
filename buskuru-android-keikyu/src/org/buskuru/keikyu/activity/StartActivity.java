@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu.activity;
 
-/* $Id: StartActivity.java 161 2014-05-19 14:26:42Z nagashiba $ */
-
 import org.buskuru.keikyu.R;
 import org.buskuru.keikyu.util.MessageUtil;
 
@@ -23,7 +21,6 @@ import android.support.v4.app.FragmentActivity;
  * スタート画面を処理するアクティビティクラスです。
  *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 public class StartActivity extends FragmentActivity {
 

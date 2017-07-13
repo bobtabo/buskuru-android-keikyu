@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.adapter;
-
-/* $Id: TimeTableFavoritesAdapter.java 376 2015-01-25 16:51:18Z nagashiba $ */
 
 import java.util.List;
 import java.util.Map;
@@ -21,9 +19,8 @@ import android.widget.TextView;
 
 /**
  * 停留所リストのアダプタクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 376 $ $Date: 2015-01-26 01:51:18 +0900 (月, 26 1 2015) $
  */
 public class TimeTableFavoritesAdapter extends SimpleAdapter {
 
@@ -31,7 +28,7 @@ public class TimeTableFavoritesAdapter extends SimpleAdapter {
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 * @param data
 	 * @param resource
@@ -71,7 +68,7 @@ public class TimeTableFavoritesAdapter extends SimpleAdapter {
 
 	/**
 	 * リストデータを取得します。
-	 * 
+	 *
 	 * @return リストデータ
 	 */
 	public List<? extends Map<String, ?>> getData() {

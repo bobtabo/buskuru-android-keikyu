@@ -1,19 +1,17 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.dto;
-
-/* $Id: StationFromToDto.java 161 2014-05-19 14:26:42Z nagashiba $ */
 
 import java.io.Serializable;
 
 import org.buskuru.keikyu.util.StringUtil;
 
 /**
- * 
- * 
+ * バス停留所FromTo情報を格納するDTOクラスです。
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
  * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */

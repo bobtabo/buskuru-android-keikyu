@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.parse;
-
-/* $Id: TimeTableBusListParser.java 184 2014-05-25 11:23:35Z nagashiba $ */
 
 import java.io.IOException;
 import java.io.UnsupportedEncodingException;
@@ -23,9 +21,8 @@ import org.htmlcleaner.TagNode;
 
 /**
  * 時刻表／バスリストHTMLを解析するクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 184 $ $Date: 2014-05-25 20:23:35 +0900 (日, 25 5 2014) $
  */
 public class TimeTableBusListParser extends BaseHtmlParser {
 
@@ -61,7 +58,7 @@ public class TimeTableBusListParser extends BaseHtmlParser {
 
 	/**
 	 * HTMLを解析し、バス停マップを作成します。
-	 * 
+	 *
 	 * @param html
 	 *            HTML
 	 * @return バス停マップのリスト

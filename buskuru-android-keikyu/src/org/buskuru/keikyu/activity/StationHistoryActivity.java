@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.activity;
-
-/* $Id: StationHistoryActivity.java 161 2014-05-19 14:26:42Z nagashiba $ */
 
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -30,9 +28,8 @@ import android.widget.ListView;
 
 /**
  * 停留所履歴を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 public class StationHistoryActivity extends BaseActivity implements OnItemClickListener,
 		OnItemLongClickListener {

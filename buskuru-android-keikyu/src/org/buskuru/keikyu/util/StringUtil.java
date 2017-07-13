@@ -1,17 +1,14 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.util;
 
-/* $Id: StringUtil.java 161 2014-05-19 14:26:42Z nagashiba $ */
-
 /**
  * 文字列に対する共通処理を行います。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 public final class StringUtil {
 
@@ -24,7 +21,7 @@ public final class StringUtil {
 
 	/**
 	 * 文字列が Null であるか確認します。
-	 * 
+	 *
 	 * @param str
 	 *            文字列
 	 * @return Null の場合 true を返します
@@ -35,7 +32,7 @@ public final class StringUtil {
 
 	/**
 	 * 文字列が Null ではないか確認します。
-	 * 
+	 *
 	 * @param str
 	 *            文字列
 	 * @return Null ではない場合 true を返します
@@ -46,7 +43,7 @@ public final class StringUtil {
 
 	/**
 	 * 文字列を返します。
-	 * 
+	 *
 	 * @param str
 	 *            対象文字列
 	 * @param nullStr
@@ -59,7 +56,7 @@ public final class StringUtil {
 
 	/**
 	 * 文字列を区切り文字で分割します。
-	 * 
+	 *
 	 * @param str
 	 *            文字列
 	 * @param delimiter
@@ -72,7 +69,7 @@ public final class StringUtil {
 
 	/**
 	 * 文字列を濁音に変換します。
-	 * 
+	 *
 	 * @param str
 	 *            文字列
 	 * @return 変換した文字列
@@ -88,7 +85,7 @@ public final class StringUtil {
 
 	/**
 	 * 指定文字列を削除した文字列を返します。
-	 * 
+	 *
 	 * @param str
 	 *            対象文字列
 	 * @param target
@@ -105,7 +102,7 @@ public final class StringUtil {
 
 	/**
 	 * 指定文字列を置換した文字列を返します。
-	 * 
+	 *
 	 * @param str
 	 *            対象文字列
 	 * @param target
@@ -124,7 +121,7 @@ public final class StringUtil {
 
 	/**
 	 * 文字列を濁音に変換します。
-	 * 
+	 *
 	 * @param str
 	 *            文字列
 	 * @return 変換した文字列

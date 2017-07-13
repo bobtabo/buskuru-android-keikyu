@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu.activity;
 
-/* $Id: NavigationActivity.java 497 2015-03-28 18:45:33Z nagashiba $ */
-
 import java.util.concurrent.TimeUnit;
 
 import org.buskuru.keikyu.BusNaviApplication;
@@ -37,7 +35,6 @@ import android.webkit.WebViewClient;
  * バス接近情報を処理するアクティビティクラスです。
  *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 497 $ $Date: 2015-03-29 03:45:33 +0900 (日, 29 3 2015) $
  */
 @SuppressWarnings("deprecation")
 @UseMenu

@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.db;
-
-/* $Id: DatabaseHelper.java 161 2014-05-19 14:26:42Z nagashiba $ */
 
 import java.sql.SQLException;
 
@@ -14,19 +12,18 @@ import org.buskuru.keikyu.db.entity.StationHistory;
 import org.buskuru.keikyu.db.entity.TimeTableFavorites;
 import org.buskuru.keikyu.db.entity.TimeTableStationHistory;
 
-import android.content.Context;
-import android.database.sqlite.SQLiteDatabase;
-import android.util.Log;
-
 import com.j256.ormlite.android.apptools.OrmLiteSqliteOpenHelper;
 import com.j256.ormlite.support.ConnectionSource;
 import com.j256.ormlite.table.TableUtils;
 
+import android.content.Context;
+import android.database.sqlite.SQLiteDatabase;
+import android.util.Log;
+
 /**
  * データベースのヘルパークラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 public class DatabaseHelper extends OrmLiteSqliteOpenHelper {
 	private static final String DATABASE_NAME = "baskuru.db";
@@ -34,7 +31,7 @@ public class DatabaseHelper extends OrmLiteSqliteOpenHelper {
 
 	/**
 	 * コンストラクタ
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 */

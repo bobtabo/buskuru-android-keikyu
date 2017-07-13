@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu;
 
-/* $Id: BusNaviApplication.java 372 2015-01-25 16:50:34Z nagashiba $ */
-
 import java.io.Serializable;
 import java.util.LinkedList;
 import java.util.List;
@@ -33,7 +31,6 @@ import android.preference.PreferenceManager;
  * バスナビアプリケーションクラスです。
  *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 372 $ $Date: 2015-01-26 01:50:34 +0900 (月, 26 1 2015) $
  */
 public class BusNaviApplication extends Application implements Constants {
 

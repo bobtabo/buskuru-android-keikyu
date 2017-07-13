@@ -1,32 +1,29 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.db.logic;
-
-/* $Id: TimeTableFavoritesLogic.java 462 2015-02-03 17:00:44Z nagashiba $ */
 
 import java.sql.SQLException;
 import java.util.List;
 
 import org.buskuru.keikyu.db.entity.TimeTableFavorites;
 
-import android.content.Context;
-
 import com.j256.ormlite.stmt.QueryBuilder;
+
+import android.content.Context;
 
 /**
  * 時刻表お気に入りLogicクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 462 $ $Date: 2015-02-04 02:00:44 +0900 (水, 04 2 2015) $
  */
 public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 */
@@ -36,7 +33,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * 指定されたお気に入り名に該当するレコードを削除します。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 * @param entity
@@ -48,7 +45,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * 指定されたお気に入り名に該当するレコードを削除します。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 * @param entity
@@ -62,7 +59,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * お気に入りを登録／更新します。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 * @param entity
@@ -74,7 +71,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * 全件を検索します。
-	 * 
+	 *
 	 * @return エンティティのリスト
 	 */
 	public List<TimeTableFavorites> findAll() {
@@ -83,7 +80,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * お気に入り名に該当するデータを取得します。
-	 * 
+	 *
 	 * @param name
 	 *            お気に入り名
 	 * @return エンティティ
@@ -102,7 +99,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * お気に入り名に該当するデータを取得します。
-	 * 
+	 *
 	 * @param id
 	 *            お気に入りID
 	 * @return エンティティ
@@ -121,7 +118,7 @@ public class TimeTableFavoritesLogic extends AbstractLogic<TimeTableFavorites> {
 
 	/**
 	 * 次の時刻を更新します。
-	 * 
+	 *
 	 * @param nextTime
 	 *            次の時刻
 	 * @param id

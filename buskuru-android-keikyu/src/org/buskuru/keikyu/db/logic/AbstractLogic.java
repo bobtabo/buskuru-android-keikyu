@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.db.logic;
-
-/* $Id: AbstractLogic.java 161 2014-05-19 14:26:42Z nagashiba $ */
 
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
@@ -16,20 +14,19 @@ import java.util.List;
 import org.buskuru.keikyu.db.DatabaseHelper;
 import org.buskuru.keikyu.util.CollectionUtil;
 
-import android.content.Context;
-import android.util.Log;
-
 import com.j256.ormlite.dao.Dao;
 import com.j256.ormlite.stmt.DeleteBuilder;
 import com.j256.ormlite.stmt.PreparedDelete;
 import com.j256.ormlite.stmt.PreparedQuery;
 import com.j256.ormlite.stmt.QueryBuilder;
 
+import android.content.Context;
+import android.util.Log;
+
 /**
  * 基底Logicクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 public class AbstractLogic<T> {
 
@@ -39,7 +36,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 */
@@ -65,7 +62,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * コンテキストを取得します。
-	 * 
+	 *
 	 * @return コンテキスト
 	 */
 	public Context getContext() {
@@ -74,7 +71,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * DatabaseHelperを取得します。
-	 * 
+	 *
 	 * @return DatabaseHelper
 	 */
 	public DatabaseHelper getDatabaseHelper() {
@@ -85,7 +82,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * insert or updateする
-	 * 
+	 *
 	 * @param word
 	 *            対象のエンティティ
 	 */
@@ -103,7 +100,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * deleteする
-	 * 
+	 *
 	 * @param word
 	 *            対象のエンティティ
 	 * @return 削除件数
@@ -123,7 +120,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * deleteする
-	 * 
+	 *
 	 * @param condition
 	 *            条件
 	 * @return 削除件数
@@ -143,7 +140,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * 全エンティティを取得する
-	 * 
+	 *
 	 * @return エンティティのリスト
 	 */
 	public List<T> findAll() {
@@ -165,7 +162,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * 全件を削除する
-	 * 
+	 *
 	 * @return 削除件数
 	 */
 	public int deleteAll() {
@@ -183,7 +180,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * エンティティを取得する
-	 * 
+	 *
 	 * @return エンティティ
 	 */
 	public T select(PreparedQuery<T> paramPreparedQuery) {
@@ -201,7 +198,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * エンティティを取得する
-	 * 
+	 *
 	 * @return エンティティ
 	 */
 	public List<T> selectList(PreparedQuery<T> paramPreparedQuery) {
@@ -219,7 +216,7 @@ public class AbstractLogic<T> {
 
 	/**
 	 * エンティティを取得する
-	 * 
+	 *
 	 * @param id
 	 *            ID
 	 * @return エンティティ

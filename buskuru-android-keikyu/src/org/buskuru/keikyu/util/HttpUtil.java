@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu.util;
 
-/* $Id: HttpUtil.java 164 2014-05-19 17:46:35Z nagashiba $ */
-
 import java.io.IOException;
 import java.util.List;
 import java.util.Map;
@@ -29,6 +27,11 @@ import org.buskuru.keikyu.exceptions.ServerConnectionException;
 
 import android.util.Log;
 
+/**
+ * HTTP関連のユーティリティクラスです。
+ *
+ * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ */
 @SuppressWarnings("deprecation")
 public final class HttpUtil {
 

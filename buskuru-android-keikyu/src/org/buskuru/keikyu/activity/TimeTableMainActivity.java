@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.activity;
-
-/* $Id: TimeTableMainActivity.java 374 2015-01-25 16:50:59Z nagashiba $ */
 
 import java.util.HashMap;
 import java.util.LinkedHashMap;
@@ -41,9 +39,8 @@ import android.widget.TextView;
 
 /**
  * 時刻表メイン画面を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 374 $ $Date: 2015-01-26 01:50:59 +0900 (月, 26 1 2015) $
  */
 public class TimeTableMainActivity extends BaseActivity implements OnItemClickListener,
 		OnItemLongClickListener, OnClickListener {
@@ -201,7 +198,7 @@ public class TimeTableMainActivity extends BaseActivity implements OnItemClickLi
 
 	/**
 	 * お気に入りマップのリストを取得します。
-	 * 
+	 *
 	 * @return お気に入りマップのリスト
 	 */
 	private List<Map<String, Object>> getFavoritesMapList() {

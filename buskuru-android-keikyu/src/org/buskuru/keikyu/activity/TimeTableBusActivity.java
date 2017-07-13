@@ -5,8 +5,6 @@
  */
 package org.buskuru.keikyu.activity;
 
-/* $Id: TimeTableBusActivity.java 161 2014-05-19 14:26:42Z nagashiba $ */
-
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -38,7 +36,6 @@ import android.widget.TextView;
  * 時刻表バス選択画面を処理するアクティビティクラスです。
  *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 161 $ $Date: 2014-05-19 23:26:42 +0900 (月, 19 5 2014) $
  */
 public class TimeTableBusActivity extends BaseActivity implements Runnable, OnItemClickListener {
 

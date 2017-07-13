@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.parse;
-
-/* $Id: SyllabaryParser.java 165 2014-05-20 04:27:14Z nagashiba $ */
 
 import java.io.IOException;
 import java.io.UnsupportedEncodingException;
@@ -21,9 +19,8 @@ import org.htmlcleaner.TagNode;
 
 /**
  * 50音HTMLを解析するクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 165 $ $Date: 2014-05-20 13:27:14 +0900 (火, 20 5 2014) $
  */
 public class SyllabaryParser extends BaseHtmlParser {
 
@@ -57,7 +54,7 @@ public class SyllabaryParser extends BaseHtmlParser {
 
 	/**
 	 * HTMLを解析し、バス停マップを作成します。
-	 * 
+	 *
 	 * @param html
 	 *            HTML
 	 * @return バス停マップのリスト

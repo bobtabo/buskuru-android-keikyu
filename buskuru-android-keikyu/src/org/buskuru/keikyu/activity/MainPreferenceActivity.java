@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.activity;
-
-/* $Id: MainPreferenceActivity.java 428 2015-01-28 17:43:56Z nagashiba $ */
 
 import java.util.Date;
 import java.util.List;
@@ -48,9 +46,8 @@ import android.widget.TimePicker;
 
 /**
  * 設定画面を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 428 $ $Date: 2015-01-29 02:43:56 +0900 (木, 29 1 2015) $
  */
 public class MainPreferenceActivity extends PreferenceActivity implements
 		OnPreferenceChangeListener, OnPreferenceClickListener, Constants {
@@ -273,7 +270,7 @@ public class MainPreferenceActivity extends PreferenceActivity implements
 
 	/**
 	 * 通知間隔サマリを設定します。
-	 * 
+	 *
 	 * @param value
 	 *            設定値
 	 */
@@ -284,7 +281,7 @@ public class MainPreferenceActivity extends PreferenceActivity implements
 
 	/**
 	 * 通知対象サマリを設定します。
-	 * 
+	 *
 	 * @param value
 	 *            設定値
 	 */
@@ -301,7 +298,7 @@ public class MainPreferenceActivity extends PreferenceActivity implements
 
 	/**
 	 * 監視時間サマリを設定します。
-	 * 
+	 *
 	 * @param hour1
 	 *            開始時
 	 * @param minute1
@@ -320,7 +317,7 @@ public class MainPreferenceActivity extends PreferenceActivity implements
 	}
 
 	/**
-	 * 
+	 *
 	 * @return
 	 */
 	private String[] getNoticeTargetEntries() {
@@ -338,7 +335,7 @@ public class MainPreferenceActivity extends PreferenceActivity implements
 	}
 
 	/**
-	 * 
+	 *
 	 * @return
 	 */
 	private String[] getNoticeTargetEntryValues() {
@@ -356,7 +353,7 @@ public class MainPreferenceActivity extends PreferenceActivity implements
 	}
 
 	/**
-	 * 
+	 *
 	 * @return
 	 */
 	private String getNoticeTargetDefaultValue() {

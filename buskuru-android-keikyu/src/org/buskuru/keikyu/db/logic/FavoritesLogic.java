@@ -1,33 +1,30 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.db.logic;
-
-/* $Id: FavoritesLogic.java 462 2015-02-03 17:00:44Z nagashiba $ */
 
 import java.sql.SQLException;
 import java.util.List;
 
 import org.buskuru.keikyu.db.entity.Favorites;
 
-import android.content.Context;
-
 import com.j256.ormlite.stmt.DeleteBuilder;
 import com.j256.ormlite.stmt.QueryBuilder;
 
+import android.content.Context;
+
 /**
  * お気に入りLogicクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 462 $ $Date: 2015-02-04 02:00:44 +0900 (水, 04 2 2015) $
  */
 public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 */
@@ -37,7 +34,7 @@ public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * 指定されたお気に入り名に該当するレコードを削除します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 */
@@ -55,7 +52,7 @@ public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * お気に入りを登録／更新します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 */
@@ -65,7 +62,7 @@ public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * 接近情報の通知対象を更新します。
-	 * 
+	 *
 	 * @param targetId
 	 *            対象ID
 	 */
@@ -83,7 +80,7 @@ public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * 全件を検索します。
-	 * 
+	 *
 	 * @return エンティティのリスト
 	 */
 	public List<Favorites> findAll() {
@@ -92,7 +89,7 @@ public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * お気に入り名に該当するデータを取得します。
-	 * 
+	 *
 	 * @param name
 	 *            お気に入り名
 	 * @return エンティティ
@@ -111,7 +108,7 @@ public class FavoritesLogic extends AbstractLogic<Favorites> {
 
 	/**
 	 * 通知対象のお気に入りデータを取得します。
-	 * 
+	 *
 	 * @return エンティティ
 	 */
 	public Favorites getEntityByNotice() {

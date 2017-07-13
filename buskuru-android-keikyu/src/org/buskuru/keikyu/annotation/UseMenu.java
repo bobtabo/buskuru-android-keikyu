@@ -1,3 +1,8 @@
+/*
+ * BusKuru is a Busnavi program developed by BobTabo.
+ *
+ * Copyright (c) 2011 BobTabo. All Rights Reserved.
+ */
 package org.buskuru.keikyu.annotation;
 
 import java.lang.annotation.ElementType;

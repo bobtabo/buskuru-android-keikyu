@@ -1,33 +1,30 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.db.logic;
-
-/* $Id: TimeTableStationHistoryLogic.java 462 2015-02-03 17:00:44Z nagashiba $ */
 
 import java.sql.SQLException;
 import java.util.List;
 
 import org.buskuru.keikyu.db.entity.TimeTableStationHistory;
 
-import android.content.Context;
-
 import com.j256.ormlite.stmt.DeleteBuilder;
 import com.j256.ormlite.stmt.QueryBuilder;
 
+import android.content.Context;
+
 /**
  * 時刻表の停留所履歴Logicクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 462 $ $Date: 2015-02-04 02:00:44 +0900 (水, 04 2 2015) $
  */
 public class TimeTableStationHistoryLogic extends AbstractLogic<TimeTableStationHistory> {
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 *            コンテキスト
 	 */
@@ -37,7 +34,7 @@ public class TimeTableStationHistoryLogic extends AbstractLogic<TimeTableStation
 
 	/**
 	 * 指定された停留所名に該当するレコードを削除します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 */
@@ -55,7 +52,7 @@ public class TimeTableStationHistoryLogic extends AbstractLogic<TimeTableStation
 
 	/**
 	 * 停留所履歴を登録／更新します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 */
@@ -69,7 +66,7 @@ public class TimeTableStationHistoryLogic extends AbstractLogic<TimeTableStation
 
 	/**
 	 * バス停履歴を取得します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 * @return エンティティのリスト
@@ -89,7 +86,7 @@ public class TimeTableStationHistoryLogic extends AbstractLogic<TimeTableStation
 
 	/**
 	 * バス停名に該当するデータを取得します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 * @return エンティティ
@@ -108,7 +105,7 @@ public class TimeTableStationHistoryLogic extends AbstractLogic<TimeTableStation
 
 	/**
 	 * バス停名に該当するデータを取得します。
-	 * 
+	 *
 	 * @param entity
 	 *            エンティティ
 	 * @return エンティティ

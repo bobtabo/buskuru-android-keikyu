@@ -1,17 +1,14 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.exceptions;
 
-/* $Id: ServerConnectionException.java 75 2014-04-20 05:13:42Z nagashiba $ */
-
 /**
  * サーバ接続失敗時にスローされる例外クラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 75 $ $Date: 2014-04-20 14:13:42 +0900 (日, 20 4 2014) $
  */
 public class ServerConnectionException extends RuntimeException {
 
@@ -27,7 +24,7 @@ public class ServerConnectionException extends RuntimeException {
 
 	/**
 	 * コンストラクタ
-	 * 
+	 *
 	 * @param s
 	 */
 	public ServerConnectionException(String s) {
@@ -36,7 +33,7 @@ public class ServerConnectionException extends RuntimeException {
 
 	/**
 	 * コンストラクタ
-	 * 
+	 *
 	 * @param s
 	 * @param throwable
 	 */
@@ -46,7 +43,7 @@ public class ServerConnectionException extends RuntimeException {
 
 	/**
 	 * コンストラクタ
-	 * 
+	 *
 	 * @param throwable
 	 */
 	public ServerConnectionException(Throwable throwable) {

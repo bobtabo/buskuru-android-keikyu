@@ -1,26 +1,23 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.util;
-
-/* $Id: ArrayUtil.java 165 2014-05-20 04:27:14Z nagashiba $ */
 
 import java.util.ArrayList;
 import java.util.List;
 
 /**
  * 配列のユーティリティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 165 $ $Date: 2014-05-20 13:27:14 +0900 (火, 20 5 2014) $
  */
 public class ArrayUtil {
 
 	/**
 	 * 配列をリストに変換します。
-	 * 
+	 *
 	 * @param array
 	 *            配列
 	 * @return リスト
@@ -35,7 +32,7 @@ public class ArrayUtil {
 
 	/**
 	 * 配列および配列の全要素が Null であるか確認します。
-	 * 
+	 *
 	 * @param array
 	 *            配列
 	 * @return 配列および配列の全要素が Null の場合 true を返します
@@ -58,7 +55,7 @@ public class ArrayUtil {
 
 	/**
 	 * 配列および配列の全要素が Null でないか確認します。
-	 * 
+	 *
 	 * @param array
 	 *            配列
 	 * @return 配列および配列の全要素が Null でない場合 true を返します
@@ -69,7 +66,7 @@ public class ArrayUtil {
 
 	/**
 	 * 配列をカンマ区切り文字列に変換します。
-	 * 
+	 *
 	 * @param array
 	 *            配列
 	 * @return カンマ区切り文字列

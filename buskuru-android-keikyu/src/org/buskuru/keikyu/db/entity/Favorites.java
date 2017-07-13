@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.db.entity;
-
-/* $Id: Favorites.java 78 2014-04-20 05:22:26Z nagashiba $ */
 
 import java.io.Serializable;
 
@@ -14,9 +12,8 @@ import com.j256.ormlite.table.DatabaseTable;
 
 /**
  * お気に入りを格納するエンティティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 78 $ $Date: 2014-04-20 14:22:26 +0900 (日, 20 4 2014) $
  */
 @DatabaseTable(tableName = "favorites")
 public class Favorites implements Serializable {

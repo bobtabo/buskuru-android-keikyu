@@ -1,11 +1,9 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.keikyu.activity;
-
-/* $Id: RouteActivity.java 428 2015-01-28 17:43:56Z nagashiba $ */
 
 import java.text.MessageFormat;
 import java.util.LinkedHashMap;
@@ -32,9 +30,8 @@ import android.widget.TextView;
 
 /**
  * 経路検索画面を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
- * @version $Revision: 428 $ $Date: 2015-01-29 02:43:56 +0900 (木, 29 1 2015) $
  */
 public class RouteActivity extends BaseActivity implements OnClickListener {
 
@@ -155,7 +152,7 @@ public class RouteActivity extends BaseActivity implements OnClickListener {
 
 	/**
 	 * 除外対象の50音を取得します。
-	 * 
+	 *
 	 * @param fromto
 	 *            From or To
 	 * @return 除外対象のカンマ区切り50音
